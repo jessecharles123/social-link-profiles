@@ -1,5 +1,6 @@
 # Frontend Mentor - Social links profile solution
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/cb7014ed-1e2a-4ae4-ae9a-0d5805c7c150/deploy-status)](https://app.netlify.com/projects/socials-link-profiles/deploys)
 This is a solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
@@ -31,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Github Repository](https://github.com/jessecharles123/social-link-profiles)
+- Live Site URL: [Netlify](https://socials-link-profiles.netlify.app/)
 
 ## My process
 
